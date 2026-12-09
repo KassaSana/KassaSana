@@ -5,7 +5,7 @@ Software engineer co-op at CVS Health and Computer Engineering master's student 
 ### Open source
 
 - **NVIDIA stdexec.** Found an MSVC miscompilation in `[[msvc::no_unique_address]]` that corrupted lambda captures. Fixed it and reported it to Microsoft. [#2383](https://github.com/NVIDIA/stdexec/pull/2383)
-- **NVIDIA CCCL.** Added IEEE 754 binary128 support to ten `cuda::std` math functions, checked bit-exact against libquadmath on about 8 million inputs. [#12398](https://github.com/NVIDIA/cccl/pull/12398)
+- **NVIDIA CCCL.** Added IEEE 754 binary128 support to eleven `cuda::std` math functions, checked bit-exact against libquadmath on about 8 million inputs. [#12398](https://github.com/NVIDIA/cccl/pull/12398)
 - **DuckDB.** Fixed DISTINCT aggregates sharing a branch with a different ORDER BY. [#27852](https://github.com/duckdb/duckdb/pull/27852)
 - **Apache DataFusion.** Two merged fixes: [#25788](https://github.com/apache/datafusion/pull/25788), [#25807](https://github.com/apache/datafusion/pull/25807)
 
