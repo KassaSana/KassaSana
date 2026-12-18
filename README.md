@@ -20,7 +20,7 @@ I build storage engines and developer tools. My open-source work focuses on nume
 ### Projects
 
 - **[DurableKV](https://github.com/KassaSana/durablekv)** · A C++20 storage engine with a write-ahead log and crash tests that kill the process and check which writes survive.
-- **[TraceBench](https://github.com/KassaSana/tracebench)** · A coding agent grader awarded 13/13 even after a one-digit change made the answer wrong. [Explore the audit](https://kassasana.github.io/tracebench/) · [Inspect the data](https://github.com/KassaSana/tracebench/tree/main/docs/evidence)
-- **[Snapback](https://github.com/KassaSana/Snapback)** · A desktop focus tracker that keeps activity data on your machine. [Try the demo](https://kassasana.github.io/Snapback/)
+- **[TraceBench](https://github.com/KassaSana/tracebench)** · A coding agent grader awarded 13/13 even after a one-digit change made the answer wrong. [Explore the audit](https://kassasana.github.io/tracebench/music-harmony.html) · [Inspect the data](https://github.com/KassaSana/tracebench/tree/main/docs/evidence)
+- **[Snapback](https://github.com/KassaSana/Snapback)** · A desktop focus tracker that keeps activity data on your machine. [Try the demo](https://kassasana.github.io/Snapback/) · [Reproduce the benchmarks](https://github.com/KassaSana/Snapback/blob/master/docs/benchmarking.md)
 
 [Portfolio](https://kassasana.github.io/) · [LinkedIn](https://www.linkedin.com/in/kassahun-sanayew-a39164223/) · [Email](mailto:k.sanayew@ufl.edu)
